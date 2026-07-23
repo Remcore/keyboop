@@ -6,3 +6,6 @@ Keyboop.app/
 # Punto-копии для reverse-engineering — не коммитим бинарь
 research/punto-switcher/PuntoSwitcher.app/
 PuntoS files/
+
+# Vendored deps (собираются отдельно, см. build-app-intel.sh)
+vendor/
